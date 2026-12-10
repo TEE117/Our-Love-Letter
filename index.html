@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Love Letter 🌻</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- พื้นที่เอฟเฟกต์ลอย -->
+  <div class="effects-layer" id="effectsLayer" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <a href="#home" class="logo">🌻 Our Love</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="เปิดเมนู">☰</button>
+    <nav id="navMenu">
+      <a href="#home">หน้าแรก</a>
+      <a href="#letter">จดหมาย</a>
+      <a href="#memories">ความหมายของทานตะวัน</a>
+      <a href="#song">เพลงของเรา</a>
+      <a href="#forever">วันของเรา</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="sunflower-decoration">🌻</div>
+      <p class="small-title">A SPECIAL LETTER FOR YOU</p>
+      <h1 class="sparkle-title">ถึงอิงรัตตตตต 💛</h1>
+      <p class="hero-text">
+        ขอบคุณที่เข้ามาเป็นความสุขในทุก ๆ วันของพี่นะ
+      </p>
+      <a href="#letter" class="main-button">อ่านจดหมายของเรา 💌</a>
+      <div class="floating-heart">💛</div>
+      <div class="hero-hint">เลื่อนลงไปดูของขวัญวันครบรอบของเรานะ ↓</div>
+    </section>
+
+    <section class="section letter-section reveal" id="letter">
+      <p class="small-title">A LETTER FROM MY HEART</p>
+      <h2 class="sparkle-title">จดหมายถึงคนพิเศษ 💌</h2>
+      <p class="section-description">
+        มีบางอย่างที่อยากบอก ลองเปิดซองจดหมายดูนะ
+      </p>
+
+      <div class="envelope-area">
+        <button class="envelope-button" id="openLetter"
+          aria-label="เปิดซองจดหมาย">
+          <div class="envelope">
+            <div class="envelope-back"></div>
+            <div class="envelope-letter"></div>
+            <div class="envelope-front"></div>
+            <div class="envelope-flap"></div>
+            <div class="envelope-heart">♥</div>
+          </div>
+          <span class="envelope-caption">กดเพื่อเปิดจดหมาย 💛</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="section memories-section reveal" id="memories">
+      <p class="small-title">SUNFLOWER SYMBOLISM</p>
+      <h2 class="sparkle-title">ความหมายของทานตะวัน 🌻</h2>
+      <p class="section-description">
+        ดอกทานตะวันกับความรักที่อยากมอบให้อิง
+      </p>
+
+      <div class="memory-grid">
+        <article class="memory-card">
+          <div class="memory-icon">🌻</div>
+          <h3>1. รักที่มั่นคง</h3>
+          <p>
+            ทานตะวันที่หันเข้าหาแสงอาทิตย์
+            เปรียบเหมือนความรักที่ยังคงเลือกคนเดิม
+            และพร้อมอยู่เคียงข้างกันเสมอ
+          </p>
+        </article>
+
+        <article class="memory-card">
+          <div class="memory-icon">☀️</div>
+          <h3>2. รักที่สดใส</h3>
+          <p>
+            สีเหลืองสดใสของทานตะวัน
+            เปรียบเหมือนรอยยิ้มและความสุข
+            ที่อิงเข้ามาเติมเต็มให้ทุกวันของพี่
+          </p>
+        </article>
+
+        <article class="memory-card">
+          <div class="memory-icon">💛</div>
+          <h3>3. รักที่เติบโต</h3>
+          <p>
+            ทานตะวันที่ค่อย ๆ เติบโต
+            เปรียบเหมือนความรักของเรา
+            ที่จะเรียนรู้ เข้าใจ และเติบโตไปด้วยกัน
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section song-section reveal" id="song">
+      <div class="song-icon">🎵</div>
+      <p class="small-title">OUR SPECIAL SONG</p>
+      <h2 class="sparkle-title">เพลงที่อยากให้เธอฟัง 💕</h2>
+      <p class="section-description">
+        เพลงนี้มีความหมายบางอย่างที่อยากส่งไปให้อิง
+      </p>
+      <a class="main-button"
+        href="https://youtu.be/fgj8x925w0o"
+        target="_blank"
+        rel="noopener noreferrer">
+        ▶ เปิดเพลงของเรา
+      </a>
+    </section>
+
+    <section class="section forever-section reveal" id="forever">
+      <p class="small-title">EVERY DAY WITH YOU</p>
+      <h2 class="sparkle-title">เวลาที่เราได้มีกัน 💛</h2>
+      <p class="section-description">
+        ตั้งแต่วันที่ 13 พฤศจิกายน 2026
+      </p>
+
+      <div class="counter-box">
+        <div class="counter-number" id="daysTogether">0</div>
+        <div class="counter-label">วันที่เราได้มีกัน 🌻</div>
+      </div>
+
+      <button class="main-button surprise-button" id="surpriseButton">
+        กดรับข้อความพิเศษ 🎁
+      </button>
+      <p class="surprise-message" id="surpriseMessage" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with 💛 for Ing Ratt</p>
+    <p>ขอให้เรามีรอยยิ้มให้กันในทุก ๆ วัน 🌻</p>
+  </footer>
+
+  <!-- Letter Modal -->
+  <div class="letter-modal" id="letterModal"
+    aria-hidden="true" role="dialog"
+    aria-modal="true" aria-labelledby="letterTitle">
+
+    <div class="letter-backdrop" id="letterBackdrop"></div>
+
+    <article class="letter-sheet">
+      <button class="close-letter" id="closeLetter"
+        aria-label="ปิดจดหมาย">×</button>
+
+      <div class="letter-decoration">🌻</div>
+      <p class="small-title">A LETTER FOR YOU</p>
+      <h2 id="letterTitle">ถึงอิงรัตตตตต 💛</h2>
+
+      <div class="letter-content">
+        <p>ครบรอบ 1 เดือนแล้วน้าาา อิงรัตตต</p>
+        <p>
+          Tรักเธอมาก ๆ นะ ถึงวันที่เราเจอกันตั้งแต่แรก
+          จะทำตัวเหมือนไม่ได้ชอบ แต่จริง ๆ ก็แอบปลื้มอยู่นิด ๆ นะ
+          แต่ไม่ได้บอก
+        </p>
+        <p>
+          แต่ตอนนี้ T ดีใจมาก ๆ นะที่อิงมาคบกับพี่
+          ขอบคุณนะที่ตั้งใจรัก T จริง ๆ
+        </p>
+        <p>
+          ที่บอกไปทั้งหมดก็อยากจะบอกว่า
+          T รักอิงมาก ๆ นะ ❤️❤️❤️
+        </p>
+      </div>
+
+      <div class="letter-signature">
+        With Love 💛<br>
+        จากคนที่รักอิง
+      </div>
+
+      <button class="main-button close-bottom" id="closeLetterBottom">
+        ปิดจดหมาย
+      </button>
+    </article>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
